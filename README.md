@@ -127,10 +127,11 @@ SELECT * FROM products WHERE status in (“A”, “B”)
 5. $ dotnet new api -n Api
 6. $ cd Api/
 7. code .
-8. MongoAtlas → Database Access → Add → user: api e password: 0v0iIx1vtdZsJKPy
+8. MongoAtlas → Database Access → Add → user: api e uma senha gerada na hora (não versionar)
 9. Network Access → Allow Access From Anywhere
 10. Clusters – Connect – Connect with your application – C#/.NET – Versão mais recente
-11. mongodb+srv://api:0v0iIx1vtdZsJKPy@cluster0.cyimu.gcp.mongodb.net/<dbname>?retryWrites=true&w=majority
+11. mongodb+srv://api:<senha>@<seu-cluster>.mongodb.net/<dbname>?retryWrites=true&w=majority
+    - A conexão fica fora do código: `ConnectionString="mongodb+srv://..." dotnet run`. A variável de ambiente tem prioridade sobre o `appsettings.json`.
 12. https://github.com/mongodb/mongo-csharp-driver
 13. dotnet add package MongoDB.Driver
 14. https://http.cat/
